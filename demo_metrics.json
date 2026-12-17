@@ -1,0 +1,7 @@
+{
+  "target": "incident_next_30m (filtered to is_anomaly == 0)",
+  "train_rows": 135634,
+  "test_rows": 34162,
+  "baseline_pr_auc": 0.0891,
+  "model_test_pr_auc": 0.1954
+}
